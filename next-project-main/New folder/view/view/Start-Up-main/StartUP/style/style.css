@@ -1,0 +1,131 @@
+* {
+    border-radius: none;
+}
+
+#bug-i-1,
+#bug-i-2,
+#bug-i-3,
+#bug-i-4 {
+    margin-left: 13.5rem;
+}
+
+#sec-1-bug div div h4,
+p {
+    margin: 10px;
+}
+
+#sec-1-bug {
+    margin-top: 9rem;
+}
+
+#sec-1-bug div h2 {
+    margin: 2rem;
+}
+
+#sec-1-bug div p {
+    margin-bottom: 4rem;
+}
+
+#sec-2-bug {
+    background-color: rgb(255, 238, 218);
+}
+
+#sec-2-bug div,
+#sec-2-img {
+    margin: 7rem 0.5rem 7rem 1rem;
+}
+
+#sec-2-bug img {
+    border-radius: 10px;
+    width: 35%;
+    margin-left: 6rem;
+}
+
+#sec-3-bug1,
+#sec-3-bug2,
+#sec-3-bug3,
+#sec-3-bug4 {
+    width: 29rem;
+    margin: 1rem;
+}
+
+#img-side1,
+#img-side2 {
+    width: 96%;
+    
+}
+
+#offerBoxes {
+    width: 95%;
+    margin-left: 2.5rem;
+    padding-bottom: 10rem;
+}
+
+#secondTitle {
+    background-color: rgb(255, 61, 61);
+    color: white;
+    padding: 2.8rem 1rem 2.6rem 1rem;
+}
+
+#firstTitle,
+#thiredTitle {
+    background-color: black;
+    color: white;
+    padding: 2rem 1rem 2rem 1rem;
+}
+
+#busiBox-1,
+#busiBox-3 {
+    margin-top: 2rem;
+    
+}
+
+#sec-4 {
+    background-color: rgb(184, 184, 184);
+    margin-top: 10rem;
+}
+
+#sec-5 {
+    background-color: rgb(65, 65, 65);
+}
+
+#asghar {
+    height: 14.6rem;
+}
+
+#pricing {
+    padding-top: 10rem;
+}
+
+#lists-1,
+#lists-2,
+#lists-3 {
+    border-radius: 0px;
+    
+}
+#numbers{
+    margin-top: 9rem;
+    margin-bottom: 9rem;
+}
+#ourskils{
+    margin-left: 24rem;
+}
+#nav-1{
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    top: 0;
+}
+#span-1,
+#span-2,
+#span-3{
+    color: rgb(199, 199, 199);
+}
+#signup1,
+#signup2,
+#signup3{
+    
+    color: rgb(0, 0, 0);
+    padding: 8px;
+    text-decoration: none;
+}
